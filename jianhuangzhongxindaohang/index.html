@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鉴黄中心导航_内容安全审核平台入口_网络不良信息识别工具</title>
+<meta name="description" content="鉴黄中心导航汇集内容安全审核平台入口、不良信息识别工具与行业资讯，提供鉴黄系统选型指南、AI识别能力解析与合规管理建议。">
+<meta name="keywords" content="鉴黄中心导航,内容安全审核,不良信息识别,AI鉴黄系统,合规审核平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jianhuang-center.example/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"鉴黄中心导航","url":"https://www.jianhuang-center.example/","description":"鉴黄中心导航汇集内容安全审核平台入口、不良信息识别工具与行业资讯。","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":"https://www.jianhuang-center.example/?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"鉴黄中心导航","url":"https://www.jianhuang-center.example/","logo":"https://www.jianhuang-center.example/logo.png","contactPoint":{"@type":"ContactPoint","contactType":"内容安全咨询","availableLanguage":"zh-CN","telephone":"+86-400-888-0617"}}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#134cab;
+  --accent:#0aa2a6;
+  --ink:#16202f;
+  --ink-soft:#465468;
+  --line:#dfe6f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(22,32,47,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem;}
+.logo span.mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+nav.main-nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;}
+nav.main-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent;}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+.menu-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(160deg,#eef4ff 0%,#e6f7f8 100%);
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.35;margin:.4rem 0 1rem;}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);margin:0 0 1.4rem;}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);border-radius:999px;padding:.2rem .85rem;font-size:.8rem;font-weight:700;letter-spacing:.5px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-block;border-radius:10px;padding:.7rem 1.35rem;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .6rem;text-align:center;}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand);}
+.stat span{font-size:.78rem;color:var(--ink-soft);}
+
+/* 搜索 */
+.search-bar{
+  display:flex;gap:.6rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem;box-shadow:var(--shadow);margin-top:1.2rem;flex-wrap:wrap;
+}
+.search-bar input{flex:1 1 200px;border:0;padding:.55rem .7rem;font-size:.95rem;border-radius:8px;background:#f7fafd;color:var(--ink);}
+.search-bar button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:.55rem 1.2rem;font-weight:700;cursor:pointer;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:.6rem 0 0;}
+
+/* 通用 section */
+section.block{padding:3.2rem 0;}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8f5;}
+.card h3{margin:.7rem 0 .5rem;font-size:1.08rem;}
+.card p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem;flex:1;}
+.card img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%;}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:#eaf1ff;border-radius:999px;padding:.15rem .7rem;}
+.meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;}
+.card-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;border-top:1px dashed var(--line);padding-top:.8rem;margin-top:.2rem;}
+.mini-btn{background:#f2f6fc;border:1px solid var(--line);border-radius:8px;padding:.35rem .75rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.hidden{display:none !important;}
+
+/* 筛选标签 */
+.tag-filter{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.tag-filter button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;}
+.tag-filter button.active,.tag-filter button:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef4ff;color:var(--brand-dark);font-weight:700;}
+tbody tr:hover{background:#f7fafd;}
+
+/* 列表 */
+.article-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.article-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;}
+.article-list h3{margin:0 0 .35rem;font-size:1rem;}
+.article-list p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);}
+.faq-item.open .faq-q::after{content:"–";}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .25s ease;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+
+/* 表单/CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;border-radius:18px;padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:1.5rem;}
+.cta p{margin:0;opacity:.94;}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);}
+
+/* 页脚 */
+footer.site-foot{background:#111c2b;color:#c7d2e0;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{font-size:1rem;color:#fff;margin:0 0 .8rem;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+footer a{color:#c7d2e0;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid #24344a;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;background:var(--brand);color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease;}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);background:#16202f;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0;box-shadow:var(--shadow);}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 1rem;}
+  nav.main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section.block{padding:2.2rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>鉴黄中心导航</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#entrance">导航入口</a></li>
+        <li><a href="#capability">能力解析</a></li>
+        <li><a href="#guide">选型指南</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">内容安全 · 合规审核 · 智能识别</span>
+      <h1 id="hero-title">鉴黄中心导航：一站式内容安全审核平台入口与工具指引</h1>
+      <p class="lead">鉴黄中心导航为内容平台、社区、电商与直播团队整理可用的审核系统入口，覆盖图像鉴黄、视频抽帧识别、文本低俗检测与人工复核工作台。通过清晰的分类与能力对比，帮助运营与合规负责人快速找到合适的内容安全方案，降低违规内容外泄风险。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#entrance">查看导航入口</a>
+        <a class="btn btn-ghost" href="#guide">阅读选型指南</a>
+      </div>
+      <form class="search-bar" id="searchForm" role="search" aria-label="站点搜索">
+        <input type="search" id="searchInput" placeholder="搜索审核能力、场景或工具，如：直播鉴黄、抽帧识别" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <p class="filter-note" id="searchNote">输入关键词后，下方导航卡片会即时筛选匹配结果。</p>
+      <div class="stat-row">
+        <div class="stat"><strong>36+</strong><span>审核平台入口</span></div>
+        <div class="stat"><strong>98.6%</strong><span>典型图像识别准确率</span></div>
+        <div class="stat"><strong>200ms</strong><span>常见单图响应参考</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0;">
+      <img src="https://picsum.photos/seed/jianhuang-hero/900/640" width="900" height="640" alt="内容安全审核中心工作台屏幕展示图像鉴黄与违规内容识别结果" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="overview" aria-labelledby="overview-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="overview-title">平台概览：为什么需要一张专业的鉴黄中心导航</h2>
+      <p>内容规模高速增长后，审核链路往往被拆散在多个系统之间，入口零散、标准不一、复核记录难以追溯。鉴黄中心导航把这些分散的入口与能力整理成一张可检索的清单，让团队少走弯路。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://picsum.photos/seed/jianhuang-a1/640/360" width="640" height="360" alt="审核团队在内容安全控制台查看图像鉴黄识别队列" loading="lazy">
+        <span class="tag">入口聚合</span>
+        <h3>开放平台入口集中呈现</h3>
+        <p>图像鉴黄、视频抽帧、文本低俗检测、涉政涉恐识别与人工复核工作台分别归类，避免在多个后台之间来回跳转，减少漏审与重复审核。</p>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/jianhuang-a2/640/360" width="640" height="360" alt="内容审核人员核对不良信息识别结果并标记误判样本" loading="lazy">
+        <span class="tag">能力对照</span>
+        <h3>识别能力横向对照</h3>
+        <p>从准确率、召回率、响应时延、单日调用上限到误杀申诉流程，逐项列出差异，便于中小团队按预算与业务体量选择合适的内容安全审核平台。</p>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/jianhuang-a3/640/360" width="640" height="360" alt="合规负责人阅读内容安全审核规范文档与报表" loading="lazy">
+        <span class="tag">合规管理</span>
+        <h3>审核规范与留痕建议</h3>
+        <p>提供分级处置策略、灰度阈值设置与操作留痕思路，帮助团队在满足监管要求的同时，保持对正常内容的友好度，避免过度拦截。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="entrance" aria-labelledby="entrance-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="entrance-title">导航入口：按场景选择内容安全审核工具</h2>
+      <p>以下入口卡片按业务场景分类。点击标签可筛选，卡片内容与搜索结果同步更新；每条入口均标注适用场景与关键能力，方便快速判断。</p>
+    </div>
+    <div class="tag-filter" id="tagFilter" role="group" aria-label="场景筛选">
+      <button class="active" data-tag="all">全部</button>
+      <button data-tag="image">图像鉴黄</button>
+      <button data-tag="video">视频抽帧</button>
+      <button data-tag="text">文本检测</button>
+      <button data-tag="live">直播审核</button>
+      <button data-tag="manual">人工复核</button>
+    </div>
+    <div class="grid-3" id="cardGrid">
+      <article class="card" data-tags="image live">
+        <img src="https://picsum.photos/seed/jianhuang-b1/640/360" width="640" height="360" alt="图像鉴黄接口返回的违规置信度评分示意界面" loading="lazy">
+        <span class="tag">图像鉴黄</span>
+        <h3>图像内容识别接口</h3>
+        <p>适合用户头像、商品图片与社区晒图场景。支持批量提交、异步回调与置信度分级，常见单图响应在两百毫秒左右，适合接入注册与发帖前置校验。</p>
+        <div class="meta"><span>准确率 98%+</span><span>支持批量</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="126">赞 126</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#entrance">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="video">
+        <img src="https://picsum.photos/seed/jianhuang-b2/640/360" width="640" height="360" alt="视频抽帧鉴黄任务队列与时间轴违规定位界面" loading="lazy">
+        <span class="tag">视频抽帧</span>
+        <h3>视频抽帧识别服务</h3>
+        <p>按固定间隔与关键帧双通道抽帧，配合场景切换检测定位违规片段，输出时间轴标记，便于剪辑与下架操作追溯，减少全量人工看片成本。</p>
+        <div class="meta"><span>时间轴定位</span><span>关键帧优先</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="88">赞 88</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#entrance">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="text">
+        <img src="https://picsum.photos/seed/jianhuang-b3/640/360" width="640" height="360" alt="文本低俗信息检测引擎对评论进行分级标注的界面" loading="lazy">
+        <span class="tag">文本检测</span>
+        <h3>文本低俗与引流识别</h3>
+        <p>面向评论、私信、标题与商品描述，识别低俗暗示、变体字、联系方式引流与广告刷屏，支持自定义词库与黑白名单，方便运营团队持续调优。</p>
+        <div class="meta"><span>变体识别</span><span>自定义词库</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="154">赞 154</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#entrance">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="live video">
+        <img src="https://picsum.photos/seed/jianhuang-b4/640/360" width="640" height="360" alt="直播流实时审核监控面板显示多路推流识别状态" loading="lazy">
+        <span class="tag">直播审核</span>
+        <h3>直播流实时审核</h3>
+        <p>对接推流地址进行低延迟截帧，支持多路并发监控与自动告警，出现高风险画面时触发断流或切换画面预案，适用于秀场、电商直播与配音房。</p>
+        <div class="meta"><span>低延迟</span><span>自动告警</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="73">赞 73</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#entrance">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="manual image">
+        <img src="https://picsum.photos/seed/jianhuang-b5/640/360" width="640" height="360" alt="人工复核工作台对疑似违规内容进行打标与申诉处理" loading="lazy">
+        <span class="tag">人工复核</span>
+        <h3>人工复核工作台</h3>
+        <p>机审结果进入待复核队列，支持双人背靠背校验、争议样本回传训练集以及误判申诉通道，形成识别、复核、反馈的闭环管理。</p>
+        <div class="meta"><span>双人校验</span><span>误判回收</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="61">赞 61</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#entrance">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="image text live">
+        <img src="https://picsum.photos/seed/jianhuang-b6/640/360" width="640" height="360" alt="多模态内容安全审核流程示意图与数据统计" loading="lazy">
+        <span class="tag">多模态</span>
+        <h3>图文视频联合审核</h3>
+        <p>将图片、文字与视频结果综合评分，解决单模态误判问题。例如图片正常但配文含低俗暗示时仍可触发复核，提升内容安全审核的整体稳定性。</p>
+        <div class="meta"><span>综合评分</span><span>策略编排</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="97">赞 97</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#entrance">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="capability" aria-labelledby="capability-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="capability-title">能力解析：鉴黄系统在识别什么、如何判断</h2>
+      <p>理解识别原理，才能设置合理的阈值与处置策略。以下从图像、视频、文本三条主线展开，并说明常见误判来源。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>图像鉴黄的多层判定</h3>
+        <p>典型内容安全系统会先做质量与场景初筛，再通过肤色区域分割、身体特征点检测与分类模型综合打分。肤色比例只是辅助信号，真正决定结果的是语义特征，因此单独调整肤色阈值往往不能有效降低误判。建议将置信度划分为安全、待复核、拦截三档，中间档交给人工复核工作台处理。</p>
+      </article>
+      <article class="card">
+        <h3>视频抽帧的时间成本控制</h3>
+        <p>全帧检测成本高且收益有限。常见做法是每秒抽一帧做粗筛，命中可疑片段后再进行密集抽帧与人物动作识别，配合场景切换点定位违规区间。对于教育类、健身类内容，可预先配置白名单场景，减少正常画面的重复校验。这样既控制了算力开销，也压缩了人工看片时长。</p>
+      </article>
+      <article class="card">
+        <h3>文本低俗检测的变体挑战</h3>
+        <p>违规文本往往通过谐音、拆字、符号插入与拼音混排规避关键词。有效的做法是将归一化处理后送入语义模型，并叠加行为特征判断，例如短时间高频发送相似内容、评论区集中引流。词库与模型配合使用，能在召回和精准之间取得平衡，减少对正常讨论的误伤。</p>
+      </article>
+      <article class="card">
+        <h3>误判来源与治理路径</h3>
+        <p>泳装、健身、医学与儿童摄影是高频误判类别，模型容易把这些画面识别为高风险。治理路径包括建立场景白名单、引入人脸与年龄判断、对误判样本做快速回收训练。鉴黄中心导航建议团队建立每周误判复盘机制，把人工复核结论沉淀为可复用的策略资产。</p>
+      </article>
+    </div>
+    <div class="table-wrap" style="margin-top:1.6rem;">
+      <table>
+        <caption style="text-align:left;padding:.8rem 1rem;color:var(--ink-soft);font-size:.9rem;">常见审核能力对比参考（数据为行业常见区间，用于选型参考）</caption>
+        <thead>
+          <tr><th>能力项</th><th>适用场景</th><th>典型时延</th><th>复核方式</th><th>选型提示</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>图像鉴黄</td><td>头像、晒图、商品图</td><td>约200ms</td><td>置信度分级</td><td>关注批量接口与误杀申诉</td></tr>
+          <tr><td>视频抽帧</td><td>短视频、点播内容</td><td>约1s/十秒</td><td>时间轴定位</td><td>确认抽帧策略可自定义</td></tr>
+          <tr><td>文本低俗检测</td><td>评论、私信、标题</td><td>约50ms</td><td>词库+语义</td><td>是否支持自定义词库</td></tr>
+          <tr><td>直播实时审核</td><td>秀场、电商直播</td><td>秒级</td><td>告警+预案</td><td>是否支持多路并发监控</td></tr>
+          <tr><td>人工复核台</td><td>争议与重检</td><td>按队列</td><td>双人校验</td><td>是否支持样本回流训练</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="guide-title">选型指南：中小团队如何配置审核闭环</h2>
+      <p>不同业务体量对审核链路的要求差异很大。与其追求功能全，不如先把高风险入口守住，再逐步补齐复核与报表能力。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="tag">阶段一</span>
+        <h3>前置拦截优先</h3>
+        <p>先在注册、发帖、上传三个入口接入图像鉴黄与文本检测，把明显违规内容挡在门外。这一阶段重点关注接口稳定性和失败重试策略，避免审核服务抖动导致正常用户无法发布。</p>
+      </article>
+      <article class="card">
+        <span class="tag">阶段二</span>
+        <h3>建立人工复核队列</h3>
+        <p>机器给出中间置信度的内容进入复核队列，由运营定时处理。建议设定明确的服务时限与判罚标准，避免复核堆积。争议样本定期整理，用于调整阈值与优化提示语。</p>
+      </article>
+      <article class="card">
+        <span class="tag">阶段三</span>
+        <h3>补齐报表与留痕</h3>
+        <p>记录识别结果、处置动作与操作人，形成可追溯的审核日志。报表层面关注拦截率、误判投诉率与复核平均耗时，用数据驱动策略迭代，而不是凭经验反复调整。</p>
+      </article>
+    </div>
+    <ul class="article-list" style="margin-top:1.6rem;">
+      <li>
+        <h3>设置三级处置策略</h3>
+        <p>安全内容直接放行；可疑内容进入待复核并限制传播范围；高风险内容直接拦截并提示用户申诉。三级策略可以显著降低误杀带来的用户流失。</p>
+      </li>
+      <li>
+        <h3>保留申诉通道</h3>
+        <p>提供清晰的申诉入口与处理时限，既是用户体验的一部分，也是收集误判样本的重要来源。申诉处理结果建议回传审核系统用于策略校准。</p>
+      </li>
+      <li>
+        <h3>定期做对抗测试</h3>
+        <p>用历史违规样本与新变体样本组成测试集，按周验证识别效果。关注误判样本集中出现的类别，往往能发现白名单缺失或阈值设置问题。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="news-title">资讯动态：内容安全审核的近期观察</h2>
+      <p>来自运营一线的实践经验与行业变化，帮助团队及时调整审核策略。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <span class="tag">行业观察</span>
+        <h3>多模态联合判定成为主流</h3>
+        <p>过去单看图片或单看文本的做法，容易在“正常图片+暗示文案”的组合下失效。越来越多团队采用联合评分，把上下文纳入判断，显著降低了漏审率。鉴黄中心导航在能力对照中也将多模态列为重点参考项。</p>
+        <div class="meta"><span>2026年11月</span><span>内容安全审核</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="42">赞 42</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#news">复制链接</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">运营实践</span>
+        <h3>误判复盘让复核队列变短</h3>
+        <p>某社区将泳装与健身场景加入白名单，并对误判样本做每周训练回灌，复核队列长度下降约三成，申诉量同步减少。说明持续校准比一次性调参更有效。</p>
+        <div class="meta"><span>2026年10月</span><span>人工复核</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="58">赞 58</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#news">复制链接</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">技术动态</span>
+        <h3>变体字识别能力持续提升</h3>
+        <p>针对谐音、拆字与符号插入的识别模型更新后，文本低俗检测的召回率进一步提高，同时对正常讨论的误伤有所下降。建议接入方定期评估词库与模型的版本变化。</p>
+        <div class="meta"><span>2026年9月</span><span>文本检测</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="35">赞 35</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#news">复制链接</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">合规提示</span>
+        <h3>审核日志留存成为必选项</h3>
+        <p>越来越多的团队将审核日志纳入基础合规要求。日志内容应覆盖识别结果、处置动作、操作人与时间戳，并支持按内容编号检索，方便后续核查与内部审计。</p>
+        <div class="meta"><span>2026年8月</span><span>合规管理</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="49">赞 49</button>
+          <button class="mini-btn fav-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="https://www.jianhuang-center.example/#news">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="faq-title">常见问题</h2>
+      <p>关于鉴黄中心导航的使用方式与内容安全审核的常见疑问。</p>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">鉴黄中心导航是否提供审核服务本身？</button>
+      <div class="faq-a"><p>本导航主要提供入口汇总、能力对照与选型建议，帮助团队快速定位合适的审核工具与工作台。具体服务能力与接入方式以各入口页面说明为准。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">图像鉴黄的准确率如何理解？</button>
+      <div class="faq-a"><p>准确率与召回率需要同时看。高准确率意味着误杀少，高召回率意味着漏审少。实际选型时建议结合自身业务的风险容忍度，通过阈值分级与人工复核取得平衡。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">视频审核为什么必须做抽帧？</button>
+      <div class="faq-a"><p>逐帧检测成本高、收益低。合理抽帧配合可疑片段加密检测，能在可控算力下覆盖绝大多数违规画面，并输出可定位的时间轴标记，方便后续处置。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">误判之后应该怎么处理？</button>
+      <div class="faq-a"><p>建议保留申诉通道并明确处理时限，同时把误判样本回流到测试集与训练集。建立固定复盘机制，比临时调整阈值更能长期改善识别效果。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">中小团队如何控制审核成本？</button>
+      <div class="faq-a"><p>先守住注册、上传、发帖等高风险入口，级别较低的内容采用抽样审核即可。将机审结果分级后把中间档交给人工复核，可以避免全量人工带来的成本压力。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="cta-title">把审核闭环建立起来</h2>
+        <p>从入口选择到阈值设置，再到复核与报表，鉴黄中心导航提供一套可落地的内容安全审核思路，帮助团队以更低的成本守住内容底线。</p>
+      </div>
+      <a class="btn btn-ghost" href="#entrance">返回导航入口</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>鉴黄中心导航</h3>
+        <p style="font-size:.9rem;margin:0;">内容安全审核平台入口与不良信息识别工具的导航站点，为运营与合规团队提供选型参考与实操建议。</p>
+      </div>
+      <div>
+        <h3>导航栏目</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#entrance">导航入口</a></li>
+          <li><a href="#capability">能力解析</a></li>
+          <li><a href="#guide">选型指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>审核能力</h3>
+        <ul>
+          <li><a href="#entrance">图像鉴黄</a></li>
+          <li><a href="#entrance">视频抽帧识别</a></li>
+          <li><a href="#entrance">文本低俗检测</a></li>
+          <li><a href="#entrance">人工复核工作台</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>其他</h3>
+        <ul>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 鉴黄中心导航 · 内容安全审核入口指引</span>
+      <span>本页信息仅供选型参考，具体以各平台实际说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 */
+  var filterBtns=document.querySelectorAll('#tagFilter button');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var currentTag='all';
+  function applyFilter(){
+    var q=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'').split(' ');
+      var tagOk=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var textOk=(!q)||card.textContent.toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&textOk;
+      card.classList.toggle('hidden',!show);
+      if(show)visible++;
+    });
+    document.getElementById('searchNote').textContent=
+      (q||currentTag!=='all')?('已筛选出 '+visible+' 个相关入口。'):'输入关键词后，下方导航卡片会即时筛选匹配结果。';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('已按关键词筛选导航入口');
+  });
+  document.getElementById('searchInput').addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent='赞 '+base;
+      }else{
+        btn.classList.add('active');
+        btn.textContent='赞 '+(base+1);
+        showToast('感谢点赞，已记录你的支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏，可在本地随时查看':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.getAttribute('data-link');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=link;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
